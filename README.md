@@ -1,12 +1,26 @@
 # T3 Code and Herdr Desktop
 
-An agent skill for coordinating visible coding agents in Herdr Desktop from T3 Code. Use Pi, Codex, Claude Code, or another installed interactive agent CLI. Each agent can use a different provider or model.
+An agent skill for coordinating visible coding agents in Herdr Desktop from T3 Code. Run Claude Code, Codex, Pi, or another installed interactive agent CLI side-by-side in one Herdr tab—each on its own provider or model—while T3 Code handles dispatch, layout visibility, and status.
 
-The skill uses `herdr-app` to show the right project tab and Herdr Core's `hc` to start, message, and check agents. It verifies that agents received their tasks and keeps implementation with the assigned agents.
+The skill uses `herdr-app` to show and split the project tab and Herdr Core's `hc` to launch, message, and monitor agents. It verifies idle prompts before sending tasks, keeps implementation with the assigned agents, and recovers closed Herdr windows without interrupting running `hc` sessions.
 
 ## Install
 
-Install T3 Code, Herdr Desktop with its `herdr-app` and `hc` commands on your PATH, and the agent CLIs you want to use. For a Codex harness, clone the skill into your personal skills directory:
+Requires T3 Code, Herdr Desktop (`herdr-app` and `hc` on your `PATH`), and the agent CLIs you want to use.
+
+### Quick install (Skills CLI)
+
+```sh
+bunx skills add deluxesande/t3-herdr
+```
+
+To install globally across supported harnesses:
+
+```sh
+bunx skills add deluxesande/t3-herdr -g
+```
+
+### Manual install (Codex)
 
 ```sh
 skill_dir="${CODEX_HOME:-$HOME/.codex}/skills"
