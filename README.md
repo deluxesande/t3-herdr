@@ -1,3 +1,5 @@
+![T3 Code × Herdr Desktop](assets/banner.png)
+
 # T3 Code and Herdr Desktop
 
 An agent skill for coordinating visible coding agents in Herdr Desktop from T3 Code. Run Claude Code, Codex, Pi, or another installed interactive agent CLI side-by-side in one Herdr tab—each on its own provider or model—while T3 Code handles dispatch, layout visibility, and status.
@@ -42,3 +44,7 @@ If you already have a local `t3-herdr` skill, compare it with this repository be
 > Use $t3-herdr to find the Herdr agent already working on this project and report its status.
 
 No provider is configured or installed by the skill. Use `hc --skill` and `herdr-app --skill` for the commands supported by your installed version.
+
+---
+
+<sub>Banner marks: T3 Code icon from T3 Code; Herdr ram mark adapted from [Herdr](https://github.com/herdrdev/herdr) (Apache-2.0).</sub>
