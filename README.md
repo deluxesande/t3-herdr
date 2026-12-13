@@ -1,4 +1,4 @@
-![T3 Code × Herdr Desktop](assets/banner.png)
+![T3 Code × Herdr Desktop](assets/t3-herdr-banner.png)
 
 # T3 Code and Herdr Desktop
 
