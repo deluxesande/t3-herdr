@@ -10,15 +10,20 @@ Requires T3 Code, Herdr Desktop (`herdr-app` and `hc` on your `PATH`), and the a
 
 ### Quick install (Skills CLI)
 
+Use your preferred package runner (`npx`, `bunx`, `pnpm dlx`, etc.):
+
 ```sh
+# npm
+npx skills add deluxesande/t3-herdr
+
+# bun
 bunx skills add deluxesande/t3-herdr
+
+# pnpm
+pnpm dlx skills add deluxesande/t3-herdr
 ```
 
-To install globally across supported harnesses:
-
-```sh
-bunx skills add deluxesande/t3-herdr -g
-```
+Append `-g` to install globally across supported harnesses (for example, `npx skills add deluxesande/t3-herdr -g` or `bunx skills add deluxesande/t3-herdr -g`).
 
 ### Manual install (Codex)
 
