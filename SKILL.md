@@ -24,7 +24,9 @@ When the user delegates work to agents in Herdr, those agents own implementation
 
 ## Wait and report
 
-Agents cannot message a T3 thread. End every brief with a completion protocol: the final message starts with `DONE:` or `BLOCKED:` followed by a terse report (commit IDs pushed, PR link, checks run, paid or external calls made). Read it with `hc read`.
+**Report back to T3.** Give the Herdr agent the originating T3 thread ID in the brief. Instruct it to use the T3 thread skill to send its completion report directly: `t3 thread send <thread-id> '<report>'`. A busy thread receives the report on its next turn; the send does not interrupt it. If T3 is unreachable from the agent's terminal, have it leave the report in the pane and collect it with `hc read`.
+
+Start the report with `DONE:` or `BLOCKED:`. Include pushed commit IDs, the PR link, checks run, and any paid or external calls made, as applicable.
 
 - Use `hc wait <terminal>` instead of sleeping and polling with `hc get` / `hc read`. It blocks inside one tool call and costs no T3 tokens while agents work. Use it whenever the user asks for progress on delegated work, not only when they say "wait". Run one wait per tool call, and set `--timeout` within the tool call's own time limit. `reason: timeout` is a check-in, so wait again. For agents without status reporting, wait for the explicit completion report.
 - `hc wait` returns on any status change, not only completion. Before reporting, confirm with `hc get` / `hc read` and the repo (`git log origin/<branch>`, PR checks) that the work is finished and the reported checks, commit, or PR exist. A reviewer that returned early reviewed a stale commit.
